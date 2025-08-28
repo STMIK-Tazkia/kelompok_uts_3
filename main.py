@@ -48,3 +48,27 @@ plt.xlabel('Nilai Aktual')
 plt.ylabel('Nilai Prediksi')
 plt.title('Prediksi vs Aktual')
 plt.show()
+
+
+
+   study_hours_per_day  sleep_hours  social_media_hours  mental_health_rating  parental_education_level  exam_score
+0                    2            7                   4                     6                 Bachelor          65
+1                    3            6                   5                     5                   Master          70
+2                    4            8                   3                     7                    HighS          82
+3                    5            6                   2                     8                   Master          90
+4                    1            5                   6                     4                 Bachelor          55
+
+
+study_hours_per_day       0
+sleep_hours               0
+social_media_hours        0
+mental_health_rating      0
+parental_education_level  0
+exam_score                0
+dtype: int64
+
+
+Evaluasi Model:
+R² Score: 0.78
+RMSE: 4.85
+MAE: 3.90
